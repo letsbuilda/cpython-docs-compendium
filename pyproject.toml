@@ -12,12 +12,12 @@ dependencies = [
 [dependency-groups]
 dev = [
     # DX
-    "nox>=2026.4.10",
-    "prek>=0.4.5",
+    "nox>=2026.10.20",
+    "prek>=0.5.11",
     # Linters
-    "ruff>=0.15.20",
-    "mypy>=2.1.0",
-    "ty>=0.0.55",
+    "ruff>=0.17.6",
+    "mypy>=2.4.1",
+    "ty>=0.0.109",
 ]
 
 [tool.uv]
