@@ -35,6 +35,7 @@ select = [
 ]
 ignore = [
     "COM812",  # conflicts with the formatter
+    "CPY001",  # no copyright headers in this repo
     "ISC001",  # conflicts with the formatter
     # No `from __future__ import annotations`, so annotation imports are evaluated at
     # runtime and cannot move into a TYPE_CHECKING block.
@@ -48,6 +49,7 @@ ignore = [
     "T201",     # CLI tools: the printed report is the deliverable
     "FBT",      # internal recursion helpers; keyword-only bools add churn, not safety
     "PLR0913",  # record/report builders take one parameter per output column by design
+    "PLR0917",  # same builders, positional by design
 ]
 # stdlib_introspect runs across the whole introspect matrix (older interpreters
 # included), so it keeps back-compatible idioms: TypeAlias over the newer `type`
