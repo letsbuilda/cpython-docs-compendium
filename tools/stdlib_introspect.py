@@ -65,7 +65,7 @@ def is_private(name: str) -> bool:
 
 
 @contextlib.contextmanager
-def _silenced() -> Generator[None, None, None]:
+def _silenced() -> Generator[None]:
     """Swallow stdout/stderr/warnings during risky imports."""
     sink = io.StringIO()
     with warnings.catch_warnings():
