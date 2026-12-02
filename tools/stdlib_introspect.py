@@ -29,7 +29,7 @@ import platform
 import sys
 import warnings
 from collections import Counter
-from collections.abc import Iterator
+from collections.abc import Generator, Iterator
 from pathlib import Path
 from types import ModuleType
 from typing import Any, TypeAlias
@@ -65,7 +65,7 @@ def is_private(name: str) -> bool:
 
 
 @contextlib.contextmanager
-def _silenced() -> Iterator[None]:
+def _silenced() -> Generator[None, None, None]:
     """Swallow stdout/stderr/warnings during risky imports."""
     sink = io.StringIO()
     with warnings.catch_warnings():
